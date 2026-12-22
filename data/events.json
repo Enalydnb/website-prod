@@ -1,5 +1,14 @@
 [
   {
+    "date": "05.03.2026 - 06.03.2027",
+    "title": "RAMPAGE WEEKEND",
+    "venue": "AFAS Dome",
+    "city": "Antwerp",
+    "tickets": "https://www.rampage-weekend.eu/tickets",
+    "doorsale": false,
+    "soldOut": false
+  },
+  {
     "date": "15.08.2026",
     "title": "BREAKZONE Festival (B2B FLOWZ)",
     "venue": "Odonien",
